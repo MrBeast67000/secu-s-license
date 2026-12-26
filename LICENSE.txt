@@ -1,0 +1,19 @@
+Secu's Dura License (SDL-1.0)
+
+Copyright (c) 2026 Secu
+
+Permission is granted to download, use, share, and redistribute the original, unmodified version of Secu's Dura.
+
+The following actions are prohibited without explicit written permission from the author:
+
+- Modifying, editing, or creating derivative versions of the mod.
+- Redistributing modified versions.
+- Claiming authorship or ownership of the mod or its source code.
+- Rebranding or publishing the mod under another name.
+- Using the mod's source code as your own work.
+
+Redistribution is permitted only if the mod remains completely unmodified and proper credit is given to the original author.
+
+All rights not expressly granted are reserved by the author.
+
+This license does not transfer ownership or copyright of the project.
